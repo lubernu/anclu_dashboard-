@@ -358,7 +358,7 @@ with col_kpis:
 
         <div class="kpi-card neutral-accent">
             <div class="kpi-label">Ingresos (Efectivo)</div>
-            <div class="kpi-value">{formatear_millones(ingresos_efectivo)}</div>
+            <div class="kpi-value">{formatear_millones(ingresos_total)}</div>
             <div class="kpi-sub white-sub">Facturación total: {formatear_millones(ingresos_totales)}</div>
         </div>
 
