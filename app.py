@@ -334,9 +334,7 @@ st.markdown("<div style='height: 0.7rem;'></div>", unsafe_allow_html=True)
 # -----------------------------------------------------------------------------
 total_ventas_registros = len(df)
 
-ingresos_efectivo = df.loc[
-    df["Forma de pago"].str.upper() == "EFECTIVO", "Valor base"
-].sum()
+ingresos_total = df["Valor base"].sum()
 ingresos_totales = df["Valor venta"].sum()
 
 categorias_equipos = ["Equipo Postpago", "Kit Prepago", "Reposición"]
