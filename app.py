@@ -534,3 +534,9 @@ with col_tabla_tipo:
         },
     )
     st.markdown("</div>", unsafe_allow_html=True)
+
+# -----------------------------------------------------------------------------
+# 7 Tabla de ventas general
+# -----------------------------------------------------------------------------
+
+st.dataframe(df, use_container_width=True)
