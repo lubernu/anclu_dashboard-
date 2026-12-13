@@ -539,4 +539,5 @@ with col_tabla_tipo:
 # 7 Tabla de ventas general
 # -----------------------------------------------------------------------------
 
-st.dataframe(df, use_container_width=True)
+
+st.dataframe(df[['Sucursal', 'Vendedor', 'Producto', 'Valor venta']], use_container_width=True)
