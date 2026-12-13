@@ -540,4 +540,4 @@ with col_tabla_tipo:
 # -----------------------------------------------------------------------------
 
 
-st.dataframe(df[['Fecha venta Like','Sucursal', 'Vendedor', 'Producto', 'Valor venta']], use_container_width=True)
+st.dataframe(df[['Fecha venta Like','Sucursal', 'Vendedor', 'Producto', 'Valor venta']], use_container_width=True,hide_index=True)
